@@ -1,0 +1,6 @@
+{
+  "name": "TrailAtlas",
+  "description": "A community-powered hiking, walking, backpacking, and outdoor discovery platform for the United States.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
